@@ -1,0 +1,5 @@
+﻿jenis,split,file,file_terkait,status,detail
+ringkasan_split,train,,,PASS,images=1436; labels=1436; valid_boxes=1436; missing_labels=0; orphan_labels=0; annotation_errors=0
+ringkasan_split,valid,,,PASS,images=202; labels=202; valid_boxes=202; missing_labels=0; orphan_labels=0; annotation_errors=0
+ringkasan_split,test,,,PASS,images=103; labels=103; valid_boxes=103; missing_labels=0; orphan_labels=0; annotation_errors=0
+data_yaml,,data.yaml,,PASS,Sesuai struktur path/images dan class 0 tabel_nutrisi

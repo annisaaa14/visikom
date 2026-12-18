@@ -1,0 +1,12 @@
+# Recommended: Windows x64, Python 3.11 (PaddlePaddle 2.6.2 wheels)
+ultralytics>=8.3,<9
+paddlepaddle==2.6.2
+paddleocr==2.9.1
+opencv-python>=4.8,<5
+requests>=2.31,<3
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9,<1
+joblib>=1.4,<2
+pandas>=2.0,<4
+scikit-learn>=1.3,<2

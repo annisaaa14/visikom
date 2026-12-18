@@ -1,0 +1,55 @@
+PEMERIKSAAN KUALITAS ANOTASI EKSTREM ? NutriScan
+Sumber fitur: dataset_visikom_detection/hasil_analisis_fitur/fitur_dataset.csv
+
+Total anotasi dalam dataset: 1741
+10 bounding box dengan luas terbesar: 10
+10 bounding box dengan aspect ratio tertinggi: 10
+Bounding box dengan relative area >= 90%: 36
+Anotasi unik yang divisualisasikan dan diperiksa: 46
+Geometri dasar: tidak ditemukan koordinat di luar gambar atau ukuran bbox nol.
+Hasil telaah visual: seluruh overlay yang dipilih tampak mencakup panel informasi nilai gizi. Kasus aspect ratio tinggi umumnya berupa panel tabel yang memang memanjang. Tidak ditemukan anotasi yang jelas salah dari visualisasi.
+Catatan kehati-hatian: 36 anotasi dengan relative area >=90% disarankan untuk tinjauan manual pada gambar asli; panel menutupi hampir seluruh frame dan beberapa batas objek berimpit dengan tepi foto sehingga ketepatan batas sulit dipastikan. Tandaan ini bukan kesimpulan bahwa anotasi salah.
+Anotasi, dataset hasil normalisasi, dan CSV analisis sebelumnya tidak diubah.
+
+DAFTAR FILE YANG DISARANKAN UNTUK TINJAUAN MANUAL (relative_area >=90%)
+- train/20241103_165144_jpg.rf.235b6ac5f0696a650ede5d06b3166be7.jpg (area=100.00%, AR=1.00)
+- train/20241103_165144_jpg.rf.309cc3c3b5b0a124153bb642c3e24078.jpg (area=92.89%, AR=1.02)
+- train/20241103_165304_jpg.rf.95e0bf3ed973ab15458720183fdef104.jpg (area=97.48%, AR=1.01)
+- train/20241103_165353_jpg.rf.24de016c3f78aa4e631789cfd136dca3.jpg (area=92.24%, AR=0.98)
+- train/20241103_165353_jpg.rf.cba5837be5b4a4e5517f55d8d3e60f07.jpg (area=100.00%, AR=1.00)
+- train/20241103_165730_jpg.rf.40e964ec7176807a7aacbce6955d8e21.jpg (area=100.00%, AR=1.00)
+- train/20241103_165730_jpg.rf.6b48595e21184bd6590c8077b271a007.jpg (area=92.40%, AR=0.96)
+- train/400-saluut-malkist-matcha-biscuit-that-combines-the-flavors-of-original-imagvayykqdh4vef_jpeg.rf.ab9d7441f7a003be340c577c1e22fa29.jpg (area=96.09%, AR=1.04)
+- train/45-hello-panda-fun-filled-biscuits-treats-milk-45-g-1-meiji-original-imagefprwwemhcvu_jpeg.rf.5229ce6f31a085faaa396c16a5378728.jpg (area=99.41%, AR=0.99)
+- train/IMG_20241119_070333_jpg.rf.42f05dfb35fb04b33b1572dc91da90a1.jpg (area=99.80%, AR=1.00)
+- train/IMG_20241119_070629_jpg.rf.93ca104fdb8396e3d973f0fd23942437.jpg (area=91.80%, AR=1.09)
+- train/images-1-_jpeg.rf.ae4bd5f244e1d3e8835d45f739500851.jpg (area=95.92%, AR=0.97)
+- train/images-1-_jpeg.rf.eb5a730d53e5717a5c0e81a0b247a90a.jpg (area=100.00%, AR=1.00)
+- train/images-2-_jpeg.rf.32d173db38a17c4fc7b870ed9e89cc46.jpg (area=94.95%, AR=0.96)
+- train/images-2-_jpeg.rf.b43bc033320da8cdf0f27d3a7ddb6742.jpg (area=100.00%, AR=1.00)
+- train/nutrition_en-15-full_jpg.rf.644b68a230a094a2d93b1639c2cbae17.jpg (area=100.00%, AR=1.00)
+- train/nutrition_en-15-full_jpg.rf.921cf0abe5b25d08a14d2fa796ecb784.jpg (area=98.93%, AR=0.99)
+- train/nutrition_en_13_full-1_jpg.rf.e1cad8f6212b857bec9d3b3141605b32.jpg (area=100.00%, AR=1.00)
+- train/nutrition_en_13_full_jpg.rf.ac41f86fb5d6ffefee4ff06e20a59c90.jpg (area=100.00%, AR=1.00)
+- train/nutrition_en_5_full_jpg.rf.04ac4bf802c10cad8270c3475dc45226.jpg (area=91.12%, AR=1.00)
+- train/nutrition_en_5_full_jpg.rf.2705431a0e0ea08d88255257836a1c01.jpg (area=100.00%, AR=1.00)
+- train/nutrition_en_8_400_jpg.rf.794f4e95a341924d07fcd14d46c9ec0f.jpg (area=100.00%, AR=1.00)
+- train/nutrition_en_8_400_jpg.rf.7cdf93536308c36a22675482cbaec621.jpg (area=94.73%, AR=0.95)
+- train/nutrition_en_9_full-1-_jpg.rf.a9f95b3ea9e6ab19ef83e5fe81edf624.jpg (area=92.29%, AR=1.05)
+- train/nutrition_es_5_full_jpg.rf.48465c05195ec22d0991f7bc6c6d61a9.jpg (area=91.31%, AR=1.01)
+- train/nutrition_es_5_full_jpg.rf.7d3511df8fe95f5831c3d2a5f39d5cbb.jpg (area=94.03%, AR=1.01)
+- train/nutrition_fr_5_full_jpg.rf.cad3c568d178afc4e3d7901ea3818ebf.jpg (area=100.00%, AR=1.00)
+- train/nutrition_id_14_full-1-_jpg.rf.386e791ab55dcf6ac47bb7fa923fb365.jpg (area=100.00%, AR=1.00)
+- train/nutrition_id_14_full-1-_jpg.rf.a56f2fb598f0361a7de7fe56961b5f6d.jpg (area=94.20%, AR=1.03)
+- train/nutrition_id_14_full_jpg.rf.1c25568e330bb5a6c23cf97b594c5eb4.jpg (area=100.00%, AR=1.00)
+- train/nutrition_id_20_full-1_jpg.rf.bf112aab8beb22eb787c94e33f0d7502.jpg (area=99.80%, AR=1.00)
+- train/nutrition_id_20_full-1_jpg.rf.e7824acbec4dcc59c78dc64f2fc95cd8.jpg (area=93.47%, AR=1.00)
+- train/nutrition_id_20_full_jpg.rf.06e7526b15d5e89c951f195ad9b5ee65.jpg (area=100.00%, AR=1.00)
+- train/nutrition_id_20_full_jpg.rf.0fa1c86fff7fbeb91f77a6f2c7635395.jpg (area=93.36%, AR=1.03)
+- train/nutrition_id_22_full_jpg.rf.0f8df4c885f18820f59f5163ef24d0f5.jpg (area=100.00%, AR=1.00)
+- train/nutrition_id_3_full_jpg.rf.800ba2b22f5464559b344088c74f9e1c.jpg (area=90.83%, AR=0.98)
+
+OUTPUT
+- kandidat_pemeriksaan.csv: metrik, kategori seleksi, status visual, catatan, dan nama overlay.
+- contact_sheet_01.jpg sampai contact_sheet_04.jpg: ringkasan visual semua 46 kandidat.
+- File JPG bernomor: overlay individual beresolusi penuh.

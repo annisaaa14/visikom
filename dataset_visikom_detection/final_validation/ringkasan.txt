@@ -1,0 +1,15 @@
+FINAL DATASET VALIDATION ? NutriScan YOLO11 Detection
+
+Ringkasan split (file gambar, file label, dan anotasi valid):
+- train: 1436 gambar; 1436 label; 1436 anotasi valid; tanpa label=0; label tanpa gambar=0; anotasi invalid=0
+- valid: 202 gambar; 202 label; 202 anotasi valid; tanpa label=0; label tanpa gambar=0; anotasi invalid=0
+- test: 103 gambar; 103 label; 103 anotasi valid; tanpa label=0; label tanpa gambar=0; anotasi invalid=0
+Jumlah pasangan gambar-label yang tidak sesuai: 0
+Jumlah anotasi invalid: 0
+Duplikat identik lintas split (SHA-256): 0 pasangan
+Kandidat sangat mirip lintas split (pHash <=4/64): 0 pasangan
+Metode kemiripan: perceptual hash DCT 64-bit, jarak Hamming <=4. Hasil adalah kandidat dan perlu verifikasi visual; metode ini dapat melewatkan gambar yang diputar/dipangkas.
+data.yaml: sesuai
+Kesimpulan pemeriksaan format/struktur: PASS
+
+Dataset tidak diubah; tidak ada gambar atau label yang dihapus; training tidak dijalankan.
